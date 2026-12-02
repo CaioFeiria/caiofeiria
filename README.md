@@ -1,6 +1,6 @@
 <h1 align="center"><img width="100%" alt="Caio Feiria" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:101828,100:3158b8&amp;height=190&amp;section=header&amp;text=Caio%20Feiria&amp;fontSize=55&amp;fontColor=ffffff&amp;animation=fadeIn" /></h1>
 
-<p align="center"><img width="540" alt="Oi, eu sou o Caio. Desenvolvo software na CodApt." src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=23&amp;pause=1700&amp;color=579AF2&amp;center=true&amp;vCenter=true&amp;width=540&amp;lines=Oi%2C+eu+sou+o+Caio.;Desenvolvo+software+na+CodApt." /></p>
+<p align="center"><img width="540" alt="Oi, eu sou o Caio. Founder da CodApt." src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=23&amp;pause=1700&amp;color=579AF2&amp;center=true&amp;vCenter=true&amp;width=540&amp;lines=Oi%2C+eu+sou+o+Caio.;Founder+da+CodApt." /></p>
 
 Trabalho com desenvolvimento de software. Gosto de pegar uma ideia, entender o que ela precisa resolver e transformar isso em um site, aplicativo, jogo ou sistema que as pessoas possam usar.
 
